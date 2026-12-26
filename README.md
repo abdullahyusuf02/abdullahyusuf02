@@ -11,8 +11,8 @@ Pelajar kelas 12 TKJ di SMKS MA'ARIF NU KENCONG dengan fokus pada administrasi j
 ---
 
 ### Certifications & Achievements
-- **MikroTik Certified Network Associate (MTCNA)**
-- **Juara Harapan 2** — Lomba IT Network System Administration (ITNSA) Tingkat Kabupaten
+- [![MTCNA](https://img.shields.io/badge/MikroTik-MTCNA%20Certified-293239?style=flat-square&logo=mikrotik&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/MTCNA.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/mtcna.pdf)
+- [![LKS](https://img.shields.io/badge/LKS%20ITNSA-Harapan%202%20(2026)-0A66C2?style=flat-square&logo=linux&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/ITNSA.pdf) — Harapan 2 LKS DIKMEN Kab. Jember — No. `400.3/221/1016.5/2026` ([Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/lks-itnsa-2026.pdf))[cite: 1]
 
 ---
 
@@ -50,5 +50,3 @@ Pelajar kelas 12 TKJ di SMKS MA'ARIF NU KENCONG dengan fokus pada administrasi j
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullohyusuf02@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/[username_linkedin])
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ayusupp)
-
-- [![MTCNA](https://img.shields.io/badge/MikroTik-MTCNA%20Certified-293239?style=flat-square&logo=mikrotik&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/mtcna.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/MTCNA.pdf)
