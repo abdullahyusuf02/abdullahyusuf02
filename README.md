@@ -52,7 +52,7 @@ Pelajar kelas 12 TKJ di SMKS MA'ARIF NU KENCONG dengan fokus pada administrasi j
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullohyusuf02@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ayusupp)
 
-
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahyusuf02/abdullahyusuf02/output/pacman-contribution-graph-dark.svg">
