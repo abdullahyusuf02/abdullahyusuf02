@@ -1,0 +1,26 @@
+name: Update Pac-Man Contribution
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Jalan otomatis tiap hari jam 09:00 WIB
+  workflow_dispatch: # Biar bisa dijalankan manual
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: abdullahyusuf02
+          games: pacman
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
