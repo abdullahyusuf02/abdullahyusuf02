@@ -1,3 +1,5 @@
+![Header](./assets/header.svg)
+
 # Halo! Saya Abdullah Yusuf
 **MikroTik Certified Network Associate (MTCNA) | Network & Linux System Administrator**  
 SMKS MA'ARIF NU KENCONG — XII Teknik Komputer dan Jaringan  
