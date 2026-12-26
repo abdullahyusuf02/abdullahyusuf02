@@ -1,16 +1,42 @@
-## Hi there 👋
+# Halo! Saya Abdullah Yusuf
+**MikroTik Certified Network Associate (MTCNA) | Network & Linux System Administrator**  
+SMKS MA'ARIF NU KENCONG — XII Teknik Komputer dan Jaringan
 
-<!--
-**abdullahyusuf02/abdullahyusuf02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Professional Summary
+Pelajar kelas 12 TKJ di SMKS MA'ARIF NU KENCONG dengan fokus pada administrasi jaringan MikroTik dan server Linux. Telah tersertifikasi **MTCNA** dan meraih **Juara Harapan 2 IT Network System Administration (ITNSA)** tingkat kabupaten.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Certifications & Achievements
+- **MikroTik Certified Network Associate (MTCNA)**
+- **Juara Harapan 2** — Lomba IT Network System Administration (ITNSA) Tingkat Kabupaten
+
+---
+
+### Technical Stack
+
+#### Networking (MikroTik RouterOS)
+- **Switching & Addressing:** Bridging, VLAN, IP Addressing, Subnetting, DHCP Server/Client
+- **Routing:** Static Routing, Default Route, Firewall NAT (Masquerade, Dst-NAT/Port Forwarding)
+- **Security:** Firewall Filter Rules, Address List, Winbox & Service Hardening
+- **Traffic & Access:** Simple Queue (QoS), Bandwidth Management, PPPoE, Wireless Configuration
+- **Tunneling & Monitoring:** Basic Tunneling (PPTP/L2TP/EoIP), Netwatch, Torch, Traffic Monitoring, Backup & Export (`.rsc`)
+
+#### Linux Server Administration (Debian12)
+- **Core Services:** Bind9 (DNS Server), ISC-DHCP-Server, NTP, SSH Server & Hardening
+- **Web & File Services:** Nginx, Apache2, Virtual Host, SSL/TLS, Nextcloud, FTP (vsftpd/ProFTPD)
+- **System & Security:** User/Group Permission, Systemd Service Management, Iptables/UFW, Basic Mail & Database Administration
+- **Troubleshooting:** Network Diagnostics (`ip`, `ss`, `ping`, `traceroute`, `dig`), Log Analysis (`journalctl`, `/var/log`)
+
+#### Virtualization & Lab Environment
+- **Proxmox VE:** VM & Container (LXC) Deployment, Bridge Networking, Resource Management
+- **Oracle VirtualBox:** Multi-node Lab Simulation (MikroTik CHR, Debian 12 Server, Android-x86)
+
+---
+
+### Contact
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullohyusuf02@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/[username_linkedin])
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/[username_instagram])
