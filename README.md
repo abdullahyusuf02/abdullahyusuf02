@@ -1,5 +1,13 @@
 ![Header](./assets/header.svg)
 
+<div align="center">
+
+[![Certificates](https://img.shields.io/badge/Certificates-MTCNA%20%26%20LKS-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdullahyusuf02/certificates)
+[![Email](https://img.shields.io/badge/Contact-Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullohyusuf02@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@ayusupp-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ayusupp)
+
+</div>
+
 <!-- # Halo! Saya Abdullah Yusuf
 **MikroTik Certified Network Associate (MTCNA) | Network & Linux System Administrator**  
 SMKS MA'ARIF NU KENCONG — XII Teknik Komputer dan Jaringan  
