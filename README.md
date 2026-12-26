@@ -11,8 +11,8 @@ Pelajar kelas 12 TKJ di SMKS MA'ARIF NU KENCONG dengan fokus pada administrasi j
 ---
 
 ### Certifications & Achievements
-- [![MTCNA](https://img.shields.io/badge/MikroTik-MTCNA%20Certified-293239?style=flat-square&logo=mikrotik&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/MTCNA.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/mtcna.pdf)
-- [![LKS](https://img.shields.io/badge/LKS%20ITNSA-Harapan%202%20(2026)-0A66C2?style=flat-square&logo=linux&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/ITNSA.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/lks-itnsa-2026.pdf)
+- [![MTCNA](https://img.shields.io/badge/MikroTik-MTCNA%20Certified-293239?style=flat-square&logo=mikrotik&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/MTCNA.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/MTCNA.pdf)
+- [![LKS](https://img.shields.io/badge/LKS%20ITNSA-Harapan%202%20(2026)-0A66C2?style=flat-square&logo=linux&logoColor=white)](https://github.com/abdullahyusuf02/certificates/blob/main/ITNSA.pdf) — [Lihat Sertifikat](https://github.com/abdullahyusuf02/certificates/blob/main/ITNSA.pdf)
 
 ---
 
